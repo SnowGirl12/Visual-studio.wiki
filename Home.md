@@ -1,3 +1,3 @@
-this.Hide();
-from2 m= new from2(); m.Show();
+this.Hide(); : tắt table trước khi mở table tiếp theo
+from m= new from(); m.Show(); : chuyển table
 
