@@ -1,0 +1,1 @@
+from m= new from(); m.Show(); : chuyển table
